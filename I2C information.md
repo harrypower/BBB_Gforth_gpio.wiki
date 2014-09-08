@@ -25,3 +25,5 @@ This is going to show the most common addresses connected to i2c-1 from linux po
 `50: -- -- -- -- UU UU UU UU -- -- -- -- -- -- -- --` <br>
 `60: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --` <br>
 `70: -- -- -- -- -- -- -- 77` <br>
+Notice the warning!  It is real because some devices can be reset or locked when they are accessed this way!<br>
+This example shows a device at address 0x77 and that device is in my case a BMP180 pressure temperature sensor!  The `UU` means those addresses were skipped because linux has some devices in use at those addresses.
