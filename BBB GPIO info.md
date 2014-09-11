@@ -8,18 +8,18 @@ The words in this library allow input and output of any of the gpio banks and pi
 
 `1 0x10000000 bbbiosetup` <br>
 
-This now lets you use the other words to read that pin or write data to the pin as follows:
+This now lets you use the other words to read that pin or write data to the pin as follows: <br>
 
-bbbiooutput 
-bbbioset 
-bbbioclear 
-bbbioinput 
-bbbioread . \ this would produce 0 or 268435456 ( this is decimal for 0x10000000)
+`bbbiooutput` 
+`bbbioset`
+`bbbioclear` 
+`bbbioinput` 
+`bbbioread .` \ this would produce 0 or 268435456 ( this is decimal for 0x10000000) <br>
 
-So you can see how easy it is to do things to the pin. After you should close the pin down as follows:
+So you can see how easy it is to do things to the pin. After you should close the pin down as follows:<br>
 
-bbbiocleanup
+`bbbiocleanup` 
 
-Now what ever settings were in the GPIO_DATAOUT and GPIO_OE registers at the start of this code should now be restored! This method of setting bank and gpio pin number allows more then one pin from a bank to be played with at a time so it give good flexability. The speeds i can achieve with this method is around 500 khz so it is much better then using linux command line or bonescript itself as they are around 4 khz.
+Now what ever settings were in the GPIO_DATAOUT and GPIO_OE registers at the start of this code should now be restored! This method of setting bank and gpio pin number allows more then one pin from a bank to be played with at a time so it give good flexability. The speeds i can achieve with this method is around 500 khz so it is much better then using linux command line or bonescript itself as they are around 4 khz.<br>
 
-Note i have played with a toggleing idea in c that the gforth code could used but i found the highest speed i could get pins to toggle were around 1 mhz so i felt it was not really need to add to this library as 500 khz is plenty for what i will be using this for.
+Note i have played with a toggleing idea in c that the gforth code could used but i found the highest speed i could get pins to toggle were around 1 mhz so i felt it was not really need to add to this library as 500 khz is plenty for what i will be using this for.<br>
