@@ -10,15 +10,15 @@ The words in this library allow input and output of any of the gpio banks and pi
 
 This now lets you use the other words to read that pin or write data to the pin as follows: <br>
 
-`bbbiooutput` 
-`bbbioset`
-`bbbioclear` 
-`bbbioinput` 
+`bbbiooutput` <br>
+`bbbioset`<br>
+`bbbioclear` <br>
+`bbbioinput` <br>
 `bbbioread .` \ this would produce 0 or 268435456 ( this is decimal for 0x10000000) <br>
 
 So you can see how easy it is to do things to the pin. After you should close the pin down as follows:<br>
 
-`bbbiocleanup` 
+`bbbiocleanup` <br>
 
 Now what ever settings were in the GPIO_DATAOUT and GPIO_OE registers at the start of this code should now be restored! This method of setting bank and gpio pin number allows more then one pin from a bank to be played with at a time so it give good flexability. The speeds i can achieve with this method is around 500 khz so it is much better then using linux command line or bonescript itself as they are around 4 khz.<br>
 
